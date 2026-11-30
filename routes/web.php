@@ -53,4 +53,7 @@ Route::middleware('auth')->group(function () {
     // ==========================================
     // MODUL BAGAS (Pengaduan)
     // ==========================================
+    Route::get('/pengaduan', function () {
+        return view('pengaduan');
+    });
 });
