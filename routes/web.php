@@ -7,6 +7,7 @@ use App\Http\Controllers\KartuController;
 use App\Http\Controllers\BukuController;
 use App\Http\Controllers\MahasiswaController;
 use App\Http\Controllers\PenerbitController;
+use App\Http\Controllers\PengaduanController;
 
 Route::get('/', function () {
     return redirect('/login');
@@ -53,7 +54,6 @@ Route::middleware('auth')->group(function () {
     // ==========================================
     // MODUL BAGAS (Pengaduan)
     // ==========================================
-    Route::get('/pengaduan', function () {
-        return view('pengaduan');
-    });
+    Route::get('/pengaduan', [PengaduanController::class, 'index'])->name('pengaduan.index');
+    Route::post('/pengaduan/store', [PengaduanController::class, 'store'])->name('pengaduan.store');
 });

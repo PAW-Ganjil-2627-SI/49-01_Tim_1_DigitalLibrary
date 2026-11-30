@@ -17,6 +17,9 @@
                         <h4 class="mb-0">Form Pengaduan Supplier / Buku</h4>
                     </div>
                     <div class="card-body">
+                        @if(session('success'))
+                            <div class="alert alert-success">{{ session('success') }}</div>
+                        @endif
                         
                         <form action="/pengaduan/store" method="POST">
                             @csrf
