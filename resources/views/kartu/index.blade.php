@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -10,13 +9,14 @@
         .detail-wrapper { display: flex; gap: 25px; margin-top: 20px; }
         .card-detail {
             flex: 1; background: white; padding: 28px;
-            border-radius: 10px; box-shadow: 0 3px 12px #0001;
+            border: 1px solid #E6DDD3;
+            border-radius: 10px; box-shadow: 0 3px 12px rgba(74, 44, 29, 0.08);
         }
-        .card-detail h2 { color: #456b98; margin-top: 0; }
+        .card-detail h2 { color: #4A2C1D; margin-top: 0; }
         .data { margin: 18px 0; }
-        .data span { display: block; color: #777; margin-bottom: 5px; }
+        .data span { display: block; color: #6E584B; margin-bottom: 5px; }
         .nomor-kartu {
-            padding: 15px; border: 1px solid #ddd;
+            padding: 15px; border: 1px solid #D5C7B8; background: #FCF9F6; color: #4A2C1D;
             border-radius: 6px; font-size: 22px; font-weight: bold;
         }
         @media (max-width: 700px) {
@@ -31,6 +31,7 @@
     <div class="navbar">
         <h2>Digital Library</h2>
         <nav>
+            <a href="/dashboard">Dashboard</a>
             <a href="{{ route('anggota.create') }}">Tambah Anggota</a>
             <a href="{{ route('anggota.index') }}">Data Anggota</a>
             <a class="aktif" href="{{ route('kartu.index') }}">Nomor Kartu</a>
@@ -136,7 +137,7 @@
 
             @if ($kartuTerpilih)
 
-                <p style="color:green;">Anggota sudah memiliki nomor kartu.</p>
+                <p style="color:#255C34; font-weight:600;">Anggota sudah memiliki nomor kartu.</p>
 
                 <div class="nomor-kartu">
                     {{ $kartuTerpilih->nomor_kartu }}

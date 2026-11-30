@@ -8,43 +8,64 @@
         :root {
             color-scheme: light;
             font-family: "Segoe UI", Tahoma, sans-serif;
-            color: #202b28;
-            background: #f2f6f3;
+            color: #2C1A12;
+            background: #F7F3EE;
         }
         * { box-sizing: border-box; }
         body { margin: 0; min-height: 100vh; }
-        header { padding: 26px max(22px, calc((100% - 1120px) / 2)); background: #173d32; color: #fff; }
-        header p { margin: 0 0 6px; color: #b9d1c5; font-size: 12px; font-weight: 700; }
+        header {
+            padding: 24px max(22px, calc((100% - 1120px) / 2));
+            background: #4A2C1D;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        header p { margin: 0 0 6px; color: #F3E5D8; font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
         h1 { margin: 0; font-size: 25px; font-weight: 650; }
-        header .subtitle { margin: 6px 0 0; color: #d3e2da; font-size: 14px; }
+        header .subtitle { margin: 6px 0 0; color: #E6D5C5; font-size: 14px; font-weight: 400; }
+        .btn-back {
+            color: #F3E5D8;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 8px 14px;
+            border: 1px solid rgba(243, 229, 216, 0.45);
+            border-radius: 6px;
+            transition: 0.2s;
+        }
+        .btn-back:hover { background: #361E13; color: #fff; }
         main { width: min(1120px, calc(100% - 40px)); margin: 30px auto 48px; }
-        h2 { margin: 0; font-size: 18px; }
+        h2 { margin: 0; font-size: 18px; color: #4A2C1D; }
         .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
-        .section-heading span { color: #63736b; font-size: 13px; }
-        .form-panel { margin-bottom: 34px; padding: 22px; border: 1px solid #dce5df; background: #fff; }
+        .section-heading span { color: #6E584B; font-size: 13px; }
+        .form-panel { margin-bottom: 34px; padding: 24px; border: 1px solid #E6DDD3; border-radius: 10px; background: #fff; box-shadow: 0 4px 14px rgba(74, 44, 29, 0.05); }
         .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
         .field { min-width: 0; }
-        label { display: block; margin-bottom: 6px; color: #405149; font-size: 13px; font-weight: 650; }
-        input, select { width: 100%; min-height: 42px; padding: 9px 11px; border: 1px solid #cbd8d0; border-radius: 3px; background: #fbfdfb; color: #202b28; font: inherit; font-size: 14px; }
-        input:focus, select:focus { border-color: #28775d; outline: 2px solid #cce5d8; }
+        label { display: block; margin-bottom: 6px; color: #4A2C1D; font-size: 13px; font-weight: 650; }
+        input, select { width: 100%; min-height: 42px; padding: 9px 11px; border: 1px solid #D5C7B8; border-radius: 6px; background: #FCF9F6; color: #2C1A12; font: inherit; font-size: 14px; }
+        input:focus, select:focus { border-color: #7B4B31; outline: 2px solid #E6D5C5; background: #fff; }
         .form-actions { display: flex; gap: 10px; margin-top: 18px; }
-        .button { display: inline-flex; min-height: 40px; align-items: center; justify-content: center; padding: 9px 15px; border: 0; border-radius: 3px; background: #17684d; color: #fff; cursor: pointer; font: inherit; font-size: 14px; font-weight: 650; text-decoration: none; }
-        .button:hover { background: #10583f; }
-        .button-secondary { background: #e8efea; color: #31443a; }
-        .button-secondary:hover { background: #dce7df; }
-        .button-danger { background: #a63e38; }
-        .button-danger:hover { background: #8d302b; }
-        .table-wrap { overflow-x: auto; border: 1px solid #dce5df; background: #fff; }
+        .button { display: inline-flex; min-height: 40px; align-items: center; justify-content: center; padding: 9px 15px; border: 0; border-radius: 6px; background: #4A2C1D; color: #fff; cursor: pointer; font: inherit; font-size: 14px; font-weight: 650; text-decoration: none; transition: 0.2s; }
+        .button:hover { background: #361E13; }
+        .button-secondary { background: #EFE4D8; color: #4A2C1D; }
+        .button-secondary:hover { background: #E2D1BF; }
+        .button-danger { background: #9E332B; color: #fff; }
+        .button-danger:hover { background: #7E2620; }
+        .table-wrap { overflow-x: auto; border: 1px solid #E6DDD3; border-radius: 10px; background: #fff; box-shadow: 0 4px 14px rgba(74, 44, 29, 0.05); }
         table { width: 100%; border-collapse: collapse; text-align: left; }
-        th, td { padding: 12px 14px; border-bottom: 1px solid #e8eee9; font-size: 13px; white-space: nowrap; }
-        th { background: #eaf1ec; color: #43564c; font-size: 12px; font-weight: 700; }
+        th, td { padding: 13px 14px; border-bottom: 1px solid #EFE7DE; font-size: 13px; white-space: nowrap; }
+        th { background: #4A2C1D; color: #fff; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; }
+        tbody tr:hover { background: #FAF6F1; }
         tbody tr:last-child td { border-bottom: 0; }
         .actions { display: flex; gap: 7px; }
         .actions form { margin: 0; }
         .actions .button { min-height: 32px; padding: 6px 10px; font-size: 12px; }
-        .empty { padding: 40px 18px; color: #63736b; text-align: center; }
-        .notice { margin-bottom: 20px; padding: 12px 14px; border-left: 3px solid #28775d; background: #e6f2e9; color: #24523e; font-size: 14px; }
-        .error { display: block; margin-top: 5px; color: #a42e2e; font-size: 12px; }
+        .empty { padding: 40px 18px; color: #8A7466; text-align: center; }
+        .notice { margin-bottom: 20px; padding: 12px 14px; border-left: 4px solid #2E7D32; border-radius: 6px; background: #E8F3EA; color: #255C34; font-size: 14px; }
+        .error { display: block; margin-top: 5px; color: #9E332B; font-size: 12px; }
         @media (max-width: 640px) {
             header { padding: 23px 20px; }
             main { width: calc(100% - 28px); margin-top: 22px; }
@@ -57,9 +78,12 @@
 </head>
 <body>
     <header>
-        <p>PERPUSTAKAAN DIGITAL</p>
-        <h1>Sistem Manajemen Perpustakaan</h1>
-        <p class="subtitle">Pengelolaan katalog dan data buku</p>
+        <div>
+            <p>PERPUSTAKAAN DIGITAL</p>
+            <h1>Sistem Manajemen Perpustakaan</h1>
+            <p class="subtitle">Pengelolaan katalog dan data buku</p>
+        </div>
+        <a href="/dashboard" class="btn-back">&larr; Kembali ke Dashboard</a>
     </header>
     <main>
         @if (session('success'))
@@ -138,7 +162,7 @@
                         @forelse ($buku as $item)
                             <tr>
                                 <td>{{ $loop->iteration }}</td>
-                                <td>{{ $item->judul }}</td>
+                                <td><strong>{{ $item->judul }}</strong></td>
                                 <td>{{ $item->isbn }}</td>
                                 <td>{{ $item->tahun_terbit }}</td>
                                 <td>{{ $item->pengarang }}</td>

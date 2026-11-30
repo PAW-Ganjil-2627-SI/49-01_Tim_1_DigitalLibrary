@@ -6,13 +6,13 @@
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: #222;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #F7F3EE;
+    color: #2C1A12;
 }
 
 header {
-    background-color: #456b98;
+    background-color: #4A2C1D;
     color: white;
 }
 
@@ -35,13 +35,18 @@ nav {
 }
 
 nav a {
-    color: white;
+    color: #F3E5D8;
     text-decoration: none;
     padding: 27px 0 23px;
 }
 
+nav a:hover {
+    color: white;
+}
+
 nav .aktif {
-    border-bottom: 3px solid white;
+    color: white;
+    border-bottom: 3px solid #F3E5D8;
 }
 
 main {
@@ -55,13 +60,13 @@ main {
 }
 
 .judul h1 {
-    color: #456b98;
+    color: #4A2C1D;
     font-size: 32px;
     margin-bottom: 8px;
 }
 
 .judul p {
-    color: #666;
+    color: #6E584B;
 }
 
 .section {
@@ -76,14 +81,16 @@ main {
     margin: auto;
     background: white;
     padding: 28px;
+    border: 1px solid #E6DDD3;
     border-radius: 10px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    box-shadow: 0 3px 12px rgba(74, 44, 29, 0.08);
 }
 
 label {
     display: block;
     margin: 15px 0 6px;
     font-weight: bold;
+    color: #4A2C1D;
 }
 
 .form-anggota input,
@@ -91,8 +98,17 @@ label {
 .form-anggota select {
     width: 100%;
     padding: 11px;
-    border: 1px solid #ccc;
+    border: 1px solid #D5C7B8;
     border-radius: 6px;
+    background-color: #FCF9F6;
+}
+
+.form-anggota input:focus,
+.form-anggota textarea:focus,
+.form-anggota select:focus {
+    outline: none;
+    border-color: #7B4B31;
+    background-color: white;
 }
 
 textarea {
@@ -103,20 +119,26 @@ textarea {
     width: 100%;
     margin-top: 20px;
     padding: 11px;
-    background: #456b98;
+    background: #4A2C1D;
     color: white;
     border: none;
     border-radius: 6px;
     cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-utama:hover {
+    background: #361E13;
 }
 
 /* TABEL */
 
 .table-box {
     background: white;
+    border: 1px solid #E6DDD3;
     border-radius: 10px;
     overflow-x: auto;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    box-shadow: 0 3px 12px rgba(74, 44, 29, 0.08);
 }
 
 table {
@@ -127,183 +149,149 @@ table {
 th, td {
     padding: 14px;
     text-align: left;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid #EFE7DE;
 }
 
 th {
-    background: #456b98;
+    background: #4A2C1D;
     color: white;
 }
 
 .btn-kecil {
     display: inline-block;
     padding: 8px 11px;
-    background: #456b98;
+    background: #4A2C1D;
     color: white;
     border: none;
     border-radius: 5px;
     text-decoration: none;
     cursor: pointer;
 }
+
+.btn-kecil:hover {
+    background: #361E13;
+}
+
 .form-inline {
     display: inline-block;
 }
 
-
 .btn-hapus-kecil {
-    background-color: #b94a48;
+    background-color: #9E332B;
     color: white;
-
     border: none;
     border-radius: 5px;
-
     padding: 8px 11px;
-
     cursor: pointer;
 }
 
+.btn-hapus-kecil:hover {
+    background-color: #7E2620;
+}
 
 .form-tipe {
     min-width: 120px;
 }
 
-
 .btn-tipe {
     width: 100%;
-
     margin-top: 5px;
-
     padding: 7px;
-
-    background-color: #456b98;
+    background-color: #4A2C1D;
     color: white;
-
     border: none;
     border-radius: 5px;
-
     cursor: pointer;
 }
 
+.btn-tipe:hover {
+    background-color: #361E13;
+}
 
 .btn-batal {
     display: block;
-
     margin-top: 10px;
     padding: 11px;
-
-    background-color: #777777;
+    background-color: #8A7466;
     color: white;
-
     text-decoration: none;
     text-align: center;
-
     border-radius: 6px;
 }
-
 
 .btn-buat,
 .btn-print {
     width: 100%;
-
     margin-top: 10px;
     padding: 12px;
-
-    background-color: #456b98;
+    background-color: #4A2C1D;
     color: white;
-
     border: none;
     border-radius: 6px;
-
     cursor: pointer;
+    font-weight: bold;
 }
 
+.btn-buat:hover,
+.btn-print:hover {
+    background-color: #361E13;
+}
 
 .kembali {
     display: inline-block;
-
     margin-bottom: 20px;
-
-    color: #456b98;
-
+    color: #4A2C1D;
+    font-weight: bold;
     text-decoration: none;
 }
-
 
 /* =========================
    PREVIEW ID CARD
    ========================= */
 
-
 .preview-card {
     margin-top: 40px;
-
     text-align: center;
 }
 
-
 .preview-card > h2 {
-    color: #456b98;
-
+    color: #4A2C1D;
     margin-bottom: 20px;
 }
-
-
 
 /* KARTU */
 
 .id-card-print {
     width: 420px;
-
     margin: 0 auto;
-
     background-color: white;
-
-    border: 1px solid #dddddd;
-
+    border: 1px solid #E6DDD3;
     border-radius: 12px;
-
     overflow: hidden;
-
-    box-shadow:
-        0 4px 15px
-        rgba(0, 0, 0, 0.12);
-
+    box-shadow: 0 4px 15px rgba(74, 44, 29, 0.14);
     text-align: left;
 }
-
-
 
 /* HEADER KARTU */
 
 .id-card-header {
-    background-color: #456b98;
-
+    background-color: #4A2C1D;
     color: white;
-
     text-align: center;
-
     padding: 18px 20px;
 }
 
-
 .id-card-header h2 {
     margin: 0;
-
     color: white;
-
     font-size: 23px;
 }
 
-
 .id-card-header p {
     margin: 5px 0 0;
-
     font-size: 13px;
-
-    color: #eef4fb;
+    color: #F3E5D8;
 }
-
-
 
 /* ISI KARTU */
 
@@ -311,156 +299,112 @@ th {
     padding: 20px 25px;
 }
 
-
 .id-data {
     margin-bottom: 15px;
 }
-
 
 .id-data:last-child {
     margin-bottom: 0;
 }
 
-
 .id-data span {
     display: block;
-
     margin-bottom: 4px;
-
-    color: #777777;
-
+    color: #6E584B;
     font-size: 12px;
 }
 
-
 .id-data strong {
     display: block;
-
-    color: #222222;
-
+    color: #2C1A12;
     font-size: 15px;
 }
-
 
 .nama-kartu {
     font-size: 20px !important;
 }
 
-
 .nomor-id {
-    color: #456b98 !important;
-
+    color: #4A2C1D !important;
     font-size: 18px !important;
 }
-
-
 
 /* FOOTER KARTU */
 
 .id-card-footer {
     padding: 10px 20px;
-
-    background-color: #f4f6f9;
-
-    color: #777777;
-
+    background-color: #F7F3EE;
+    color: #6E584B;
     font-size: 10px;
-
     text-align: center;
 }
-
-
 
 /* =========================
    HASIL CETAK ID CARD
    ========================= */
 
 @media print {
-
-
     body * {
         visibility: hidden;
     }
-
 
     .id-card-print,
     .id-card-print * {
         visibility: visible;
     }
 
-
     .id-card-print {
         position: absolute;
-
         left: 50%;
-
         top: 20px;
-
         transform: translateX(-50%);
-
         width: 86mm;
-
         margin: 0;
-
         box-shadow: none;
-
         border: 1px solid #cccccc;
-
         border-radius: 8px;
     }
-
 
     .id-card-header {
         padding: 12px 15px;
     }
 
-
     .id-card-header h2 {
         font-size: 18px;
     }
-
 
     .id-card-header p {
         font-size: 10px;
     }
 
-
     .id-card-body {
         padding: 12px 18px;
     }
-
 
     .id-data {
         margin-bottom: 8px;
     }
 
-
     .id-data span {
         font-size: 9px;
     }
-
 
     .id-data strong {
         font-size: 11px;
     }
 
-
     .nama-kartu {
         font-size: 15px !important;
     }
-
 
     .nomor-id {
         font-size: 13px !important;
     }
 
-
     .id-card-footer {
         padding: 7px 12px;
-
         font-size: 8px;
     }
-
 }
 
 .aksi-anggota .btn-kecil {
@@ -480,6 +424,6 @@ th {
 }
 
 .aksi-anggota .btn-hapus-kecil {
-    background-color: #b94a48;
+    background-color: #9E332B;
     color: white;
 }
