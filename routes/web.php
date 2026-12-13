@@ -61,4 +61,6 @@ Route::middleware('auth')->group(function () {
         // Modul Bagas (Pengaduan)
         Route::post('/pengaduan/store', [PengaduanController::class, 'store'])->name('pengaduan.store');
     });
+}); Route::get('/api/penerbit', function () {
+    return \App\Models\Penerbit::all();
 });
