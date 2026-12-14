@@ -22,7 +22,7 @@
         </div>
         <form action="/logout" method="POST">
             @csrf
-            <button type="submit" class="btn-logout">Logout</button>
+            <button type="submit" class="btn-logout">Logout</button>    
         </form>
     </div>
 

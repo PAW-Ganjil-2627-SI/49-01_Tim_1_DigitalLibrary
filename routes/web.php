@@ -47,3 +47,11 @@ Route::middleware('auth')->group(function () {
     // MODUL BAGAS (Pengaduan)
     // ==========================================
 });
+
+Route::get('/api/buku-info', function () {
+    return response()->json([
+        'status' => 'ok',
+        'app' => 'Digital Library',
+        'endpoint' => '/api/buku-info',
+    ]);
+});
