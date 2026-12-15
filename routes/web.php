@@ -64,3 +64,7 @@ Route::middleware('auth')->group(function () {
 }); Route::get('/api/penerbit', function () {
     return \App\Models\Penerbit::all();
 });
+
+Route::get('/api/buku', function () {
+    return \App\Models\Buku::all();
+});
